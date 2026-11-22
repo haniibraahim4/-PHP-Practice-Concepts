@@ -81,17 +81,17 @@
 // }
 
 
-// // indexded
+// indexded
 
-// $gender=["male","female","other"];
-// echo "the gender is : $gender[2] <br>";
+$gender=["male","female","other"];
+echo "the gender is : $gender[2] <br>";
 
-// $subjects=[
-//     "maths"=>90,
-//     "physics"=>80,
-// ];
-// echo "the marks of maths is:" . $subjects["maths"] . "<br>";
-// echo "the marks of physics is:" . $subjects["physics"] . "<br>";
+$subjects=[
+    "maths"=>90,
+    "physics"=>80,
+];
+echo "the marks of maths is:" . $subjects["maths"] . "<br>";
+echo "the marks of physics is:" . $subjects["physics"] . "<br>";
 
 
 // $name=[
